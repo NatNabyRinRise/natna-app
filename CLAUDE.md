@@ -1,5 +1,8 @@
 # CLAUDE.md
 
+> **ตอนนี้ branch หลักเป็นโหมดเดโม:** เก็บข้อมูลใน localStorage ไม่มี Supabase, login หรือลิงก์แชร์
+> รายละเอียดด้านล่างที่พูดถึง Supabase อธิบายเวอร์ชันเต็มใน branch `supabase-version`
+
 คำแนะนำสำหรับ Claude Code (claude.ai/code) เมื่อทำงานกับโค้ดในโปรเจกต์นี้
 
 ## แอปนี้คืออะไร
